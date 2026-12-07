@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Recommendation</title>
+<style>
+body {font-family:Arial;margin:0;background:#eef6f7;color:#263746}
+nav {background:#087e8b;padding:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+nav a {color:white;text-decoration:none;margin:8px;font-weight:bold}
+input,button {padding:12px;border:0;border-radius:5px}
+button {cursor:pointer;background:#f4a261;color:white}
+#results {display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.destination {background:white;padding:15px;border-radius:10px;width:300px}
+.destination img {width:100%;height:190px;object-fit:cover;border-radius:8px}
+header{text-align:center;padding:40px}
+main{text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<nav>
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+<div>
+<input id="searchInput" placeholder="Search beach, country, temple">
+<button onclick="searchDestination()">Search</button>
+<button onclick="clearSearch()">Clear</button>
+</div>
+</nav>
+
+<header>
+<h1>Welcome to Travel Recommendation</h1>
+<p>Discover beautiful destinations around the world.</p>
+</header>
+
+<main>
+<h2>Our Beach Recommendations</h2>
+<div id="results">
+<div class="destination">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Maldives Beach">
+<h3>Maldives Beach</h3>
+<p>Enjoy beautiful white sand and clear blue water.</p>
+</div>
+<div class="destination">
+<img src="https://images.unsplash.com/photo-1519046904884-53103b34b206" alt="Bali Beach">
+<h3>Bali Beach</h3>
+<p>Explore a wonderful tropical beach destination.</p>
+</div>
+</div>
+</main>
+
+<script>
+function searchDestination() {
+    const query = document.getElementById("searchInput").value.toLowerCase().trim();
+    const results = document.getElementById("results");
+    if (query.includes("beach")) {
+        results.style.display = "flex";
+    } else {
+        results.style.display = "none";
+        alert("Try searching for beach.");
+    }
+}
+function clearSearch() {
+    document.getElementById("searchInput").value = "";
+    document.getElementById("results").style.display = "flex";
+}
+</script>
+</body>
+</html>
