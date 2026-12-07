@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Travel Recommendation</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef6f7;
+    color: #263746;
+}
+nav {
+    background: #087e8b;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+main {
+    max-width: 650px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+h1, h2 { color: #087e8b; }
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+button {
+    background: #087e8b;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+
+<main>
+<h1>Contact Us</h1>
+<p>We would love to hear from you. Contact us if you have any questions or suggestions.</p>
+
+<h2>Contact Information</h2>
+<p>Email: travelrecommendation@example.com</p>
+<p>Website: Travel Recommendation</p>
+
+<h2>Send Us a Message</h2>
+
+<form action="mailto:travelrecommendation@example.com" method="post" enctype="text/plain">
+<label>Your Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+
+<label>Your Email</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<label>Subject</label>
+<input type="text" name="subject" placeholder="Enter subject" required>
+
+<label>Your Message</label>
+<textarea name="message" rows="6" placeholder="Write your message" required></textarea>
+
+<button type="submit">Send Email</button>
+</form>
+</main>
+
+</body>
+</html>
